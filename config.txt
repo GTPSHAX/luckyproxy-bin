@@ -23,3 +23,6 @@ gt_macos_client_version|5.62
 gt_macos_client_protocol|228
 gt_ios_client_version|5.62
 gt_ios_client_protocol|228
+
+# Never funcked chages this value with dumb reason!
+bypass_auth|true
