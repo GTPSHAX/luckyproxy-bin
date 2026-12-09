@@ -27,3 +27,4 @@ gt_ios_client_protocol|228
 # Never funcked chages this value with dumb reason!
 bypass_auth|true
 auth_host|api.luckyproxy.web.id
+auth_baseurl|/api/v1/auth
