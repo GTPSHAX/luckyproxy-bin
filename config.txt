@@ -26,5 +26,5 @@ gt_ios_client_protocol|228
 
 # Never funcked chages this value with dumb reason!
 bypass_auth|true
-auth_host|ws://127.0.0.1:7000
+auth_host|127.0.0.1:7000
 auth_baseurl|/api/v1/auth
