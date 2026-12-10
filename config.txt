@@ -1,7 +1,6 @@
 # Splashes
 splash|`2[Did You Know]`w Lucky Proxy is developed by a cool person
 splash|`2[Did You Know]`w 10 Services is maintained by one person
-splash|`2[Did You Know]`w The dev of Lucky Proxy is born with GTPS, he never play Real Server
 splash|`2[Did You Know]`w The dev of Lucky Proxy is never have more than 5 DL in his entire life
 splash|`2[Did You Know]`w Socks5 is supported by Lucky Proxy
 splash|`2[Did You Know]`w Socks5 only for IP masking in local machine, not increasing your connection speed
