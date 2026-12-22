@@ -2,8 +2,8 @@
 
 # 1.2.2
 
-beta|android|true|arm64-v8a|1.2.2|https://luckyproxy.web.id/beta/android/1.2.2/arm64-v8a/bin/libLuckyProxy.so|40AEE236FE0FA0638FED90DE7A266DAA4089FE1A8213DCE07736451ECBB4758E||
-beta|android|true|armeabi-v7a|1.2.2|https://luckyproxy.web.id/beta/android/1.2.2/armeabi-v7a/bin/libLuckyProxy.so|B6747F42DE1536841C42B646A9221794C5BC996FE180F395941881685CDC136E||
+beta|android|true|arm64-v8a|1.2.2|https://luckyproxy.web.id/beta/android/1.2.2/arm64-v8a/bin/libLuckyProxy.so|ADDF74AC3749805B12748A8EEDD1238B2035085022CB737D4D0F6C1910F1DEA0||
+beta|android|true|armeabi-v7a|1.2.2|https://luckyproxy.web.id/beta/android/1.2.2/armeabi-v7a/bin/libLuckyProxy.so|31776D30BED4834A32A8E15F295CC28C2710E6C60F349B5D3D44D29FE5486AF6||
 
 beta|windows|true|x64|1.2.2|https://luckyproxy.web.id/beta/windows/1.2.2/x64/bin/LuckyProxy.dll|9CC4AFBBE6CF3B5E42233B3855E36B69DE460B1F11BFAE7459FBFABBEC18A16A|https://luckyproxy.web.id/beta/windows/1.2.2/x64/bin/wintun.dll|E5DA8447DC2C320EDC0FC52FA01885C103DE8C118481F683643CACC3220DAFCE
 beta|windows|true|x86|1.2.2|https://luckyproxy.web.id/beta/windows/1.2.2/x86/bin/LuckyProxy.dll|82ACB74ADE7DBFECF62B58C8D37B58C9CA4FC634F7CE5E38F81E5ECA943FE6BA|https://luckyproxy.web.id/beta/windows/1.2.2/x86/bin/wintun.dll|D694FA46AB4CFEBCB2632D094C7AA97278EEF2F8052438621766D863AE98A931
