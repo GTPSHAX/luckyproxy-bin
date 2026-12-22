@@ -25,6 +25,7 @@ gt_ios_client_protocol|230
 
 # Never funcked chages this value with dumb reason!
 bypass_auth|false
+websocket_url|https://wss.luckyproxy.web.id
 auth_host|wss.luckyproxy.web.id
 auth_baseurl|/api/v1/auth
 vend_locator_baseurl|https://wss.luckyproxy.web.id/api/v1/vends/sync
